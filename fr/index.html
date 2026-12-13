@@ -1,179 +1,446 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <link rel="icon" type="image/png" href="https://play-lh.googleusercontent.com/PWn1wE6xZipR6OGkJ8FCZkrXHjxCLzrEVQsKMT4E_ff4x6FMlNyHTznG1X-EIc6BAA=w480-h960-rw">
-  <link rel="apple-touch-icon" href="https://play-lh.googleusercontent.com/PWn1wE6xZipR6OGkJ8FCZkrXHjxCLzrEVQsKMT4E_ff4x6FMlNyHTznG1X-EIc6BAA=w480-h960-rw">
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Concept | Apprendre pour toujours</title>
-  
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@600;700&display=swap" rel="stylesheet">
-  
-  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concept — Les sujets compliqués, enfin clairs.</title>
+  <meta name="description" content="Concept t’explique une notion à la fois, avec un exemple concret et des mots simples. Et si tu bloques, ton prof IA est là.">
+  <meta name="theme-color" content="#fbfbfa">
+  <meta property="og:title" content="Concept — Les sujets compliqués, enfin clairs.">
+  <meta property="og:description" content="Une notion à la fois, un exemple concret, des mots simples, et un prof IA quand tu bloques.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="apple-touch-icon" href="https://play-lh.googleusercontent.com/PWn1wE6xZipR6OGkJ8FCZkrXHjxCLzrEVQsKMT4E_ff4x6FMlNyHTznG1X-EIc6BAA=w480-h960-rw">
+  <link rel="alternate" hreflang="en" href="../index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="../assets/css/style.css" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
-  <header id="header" class="fixed-top">
-    <div class="container d-flex align-items-center justify-content-between">
-      <div class="logo"><h1><a href="../index.html">Concept</a></h1></div>
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link active" href="#hero">Accueil</a></li>
-          <li><a class="nav-link" href="#features">Méthodologie</a></li>
-          <li><a class="nav-link" href="#ai-teacher">Professeur IA</a></li>
-          <li><a class="getstarted" href="#hero">Télécharger</a></li>
-        </ul>
-      </nav>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img src="../assets/img/logo.svg" alt="">Concept</a>
+      <ul class="nav-links">
+        <li><a href="#why">Pourquoi Concept</a></li>
+        <li><a href="#method">Comment ça marche</a></li>
+        <li><a href="#ai-teacher">Prof IA</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang" aria-label="Langue">
+          <a href="../index.html" lang="en">EN</a>
+          <a href="index.html" class="active" lang="fr">FR</a>
+        </div>
+        <a href="#download" class="btn btn-dark">Télécharger</a>
+      </div>
     </div>
   </header>
 
-  <section id="hero">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-6" data-aos="fade-right">
-          <h1>Ne cherchez plus.<br><span style="color: #a855f7;">Sachez, simplement.</span></h1>
-          <h2>Un parcours d'apprentissage personnalisé qui s'adapte à vous.</h2>
-          <div class="d-flex gap-3">
-            <a href="https://apps.apple.com/fr/app/concept-a-new-way-to-learn/id6473735952" class="download-btn"><i class="bx bxl-apple"></i> App Store</a>
-            <a href="https://play.google.com/store/apps/details?id=com.learnbyconcept.app" class="download-btn"><i class="bx bxl-play-store"></i> Play Store</a>
+  <main>
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="pill rise"><b>Nouveau</b> Un prof IA, dispo jour et nuit</span>
+          <h1><span class="w">Les</span> <span class="w">sujets</span> <span class="w">compliqués,</span><br><span class="serif"><span class="w">enfin</span> <span class="w">clairs.</span></span></h1>
+          <p class="hero-sub rise" style="--d:.45s">Concept t’explique une notion à la fois, avec un exemple concret et des mots simples. Et si tu bloques, ton prof IA est là.</p>
+          <div class="store-row rise" style="--d:.55s">
+            <a class="store-btn" href="https://apps.apple.com/fr/app/concept-a-new-way-to-learn/id6473735952">
+              <i class="bx bxl-apple"></i><span><small>Télécharger dans l’</small><strong>App Store</strong></span>
+            </a>
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.learnbyconcept.app">
+              <i class="bx bxl-play-store"></i><span><small>Disponible sur</small><strong>Google Play</strong></span>
+            </a>
           </div>
-          <div class="mt-4">
-            <a href="../privacy-policy.html" class="privacy-link">Politique de Confidentialité</a>
+          <div class="hero-note rise" style="--d:.62s">
+            <span><i class="bx bx-check"></i>Téléchargement gratuit</span>
+            <span><i class="bx bx-check"></i>iPhone et Android</span>
           </div>
         </div>
-        <div class="col-lg-6 hero-img" data-aos="zoom-in">
-          <img src="../assets/img/hero-img.png" alt="Application Concept Mobile">
+
+        <div class="stage rise" style="--d:.7s" aria-hidden="true">
+
+          <div class="float f1">
+            <div class="level-row">
+              <div class="ring" style="--p:57"><span>4</span></div>
+              <div>
+                <div class="k">Ton niveau</div>
+                <div class="v">Niveau 4 sur 7</div>
+              </div>
+            </div>
+            <div class="bar"><i></i></div>
+          </div>
+
+          <div class="float f2">
+            <div class="toast"><span class="ic"><i class="bx bx-bookmark"></i></span>Ajouté à ton carnet</div>
+          </div>
+
+          <div class="float f3">
+            <div class="chat-bubble">
+              <div class="who"><span class="ai-dot"><i class="bx bxs-zap"></i></span>Prof IA</div>
+              <div class="bubble-slides" data-rotate>
+                <div class="slide active">Vois ça comme une <b>recette</b> : des étapes claires, toujours dans le même ordre, et le même résultat à chaque fois.</div>
+                <div class="slide">Une plante, c’est une petite <b>cuisine solaire</b> : la lumière entre, le sucre sort.</div>
+                <div class="slide">C’est une <b>boule de neige</b> : plus elle grossit, plus elle grossit vite.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float f4">
+            <div class="k">Tes matières</div>
+            <div class="chips">
+              <span class="tag blue">Informatique</span>
+              <span class="tag">Biologie</span>
+              <span class="tag">Économie</span>
+            </div>
+          </div>
+
+          <div class="phone">
+            <div class="screen">
+              <div class="island"></div>
+              <div class="status"><span>9:41</span><span class="icons"><i class="bx bx-signal-5"></i><i class="bx bx-wifi"></i><i class="bx bxs-battery-full"></i></span></div>
+              <div class="app-bar">
+                <span class="back"><i class="bx bx-chevron-left"></i></span>
+                <span class="title">Concept</span>
+                <span class="back"><i class="bx bx-bookmark"></i></span>
+              </div>
+              <div class="app-content">
+                <div class="slides" data-rotate>
+                  <div class="slide active">
+                    <div class="concept-head">
+                      <span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span>
+                      <h4>Algorithme</h4>
+                      <div class="tags"><span class="tag">Maths</span><span class="tag">Informatique</span></div>
+                    </div>
+                    <div class="block">
+                      <div class="label"><span class="n">1</span>À quoi ça sert</div>
+                      <p>Une recette pas à pas qui dit à une machine exactement comment résoudre un problème.</p>
+                    </div>
+                    <div class="block tint">
+                      <div class="label"><span class="n">2</span>Un exemple concret</div>
+                      <p>Trouver le plus grand nombre d’une liste :</p>
+                      <div class="steps-mini">
+                        <div><b>1</b>On prend le premier nombre.</div>
+                        <div><b>2</b>On le compare au suivant.</div>
+                        <div><b>3</b>On garde le plus grand, et on recommence.</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="slide">
+                    <div class="concept-head">
+                      <span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span>
+                      <h4>Photosynthèse</h4>
+                      <div class="tags"><span class="tag">Biologie</span><span class="tag">Plantes</span></div>
+                    </div>
+                    <div class="block">
+                      <div class="label"><span class="n">1</span>À quoi ça sert</div>
+                      <p>Comment les plantes transforment la lumière, l’eau et l’air en nourriture pour grandir.</p>
+                    </div>
+                    <div class="block tint">
+                      <div class="label"><span class="n">2</span>Un exemple concret</div>
+                      <p>Une feuille au soleil, étape par étape :</p>
+                      <div class="steps-mini">
+                        <div><b>1</b>Les racines puisent l’eau du sol.</div>
+                        <div><b>2</b>Les feuilles captent le CO₂ de l’air.</div>
+                        <div><b>3</b>La lumière transforme tout ça en sucre.</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="slide">
+                    <div class="concept-head">
+                      <span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span>
+                      <h4>Intérêts composés</h4>
+                      <div class="tags"><span class="tag">Économie</span><span class="tag">Argent</span></div>
+                    </div>
+                    <div class="block">
+                      <div class="label"><span class="n">1</span>À quoi ça sert</div>
+                      <p>Faire travailler ton argent : les intérêts que tu gagnes rapportent eux aussi des intérêts.</p>
+                    </div>
+                    <div class="block tint">
+                      <div class="label"><span class="n">2</span>Un exemple concret</div>
+                      <p>1 000 € placés à 5 % par an :</p>
+                      <div class="steps-mini">
+                        <div><b>1</b>Au bout d’1 an : 1 050 €.</div>
+                        <div><b>2</b>Au bout de 10 ans : 1 629 €.</div>
+                        <div><b>3</b>Au bout de 30 ans : 4 322 €.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="fab"><i class="bx bxs-zap"></i>Demander au prof IA</div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <main id="main">
-    <section id="features">
-      <div class="container">
-        <div class="section-title" data-aos="fade-up">
-          <h2>Nos Principes pédagogiques</h2>
-          <p>Une approche pédagogique conçue pour l'apprenant moderne.</p>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Algorithmes</span><span>Photosynthèse</span><span>Offre et demande</span><span>Récursivité</span><span>Trous noirs</span><span>Stoïcisme</span><span>Machine learning</span><span>Révolution française</span><span>Intérêts composés</span><span>Réseaux de neurones</span><span>Tectonique des plaques</span><span>Théorie des jeux</span>
+          <span>Algorithmes</span><span>Photosynthèse</span><span>Offre et demande</span><span>Récursivité</span><span>Trous noirs</span><span>Stoïcisme</span><span>Machine learning</span><span>Révolution française</span><span>Intérêts composés</span><span>Réseaux de neurones</span><span>Tectonique des plaques</span><span>Théorie des jeux</span>
         </div>
-        <div class="row g-4">
-          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="glass-card">
-              <div class="icon-box"><i class="bx bx-layer"></i></div>
-              <h3>Apprentissage par Concept</h3>
-              <p>Des sujets complexes décomposés en notions structurées et faciles à comprendre.</p>
+      </div>
+    </section>
+
+    <!-- ============ Problem ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pourquoi Concept</span>
+          <h2>Apprendre seul, <span class="serif">c’est épuisant.</span></h2>
+          <p>Tu cherches une définition, tu ouvres dix onglets, tu tombes sur trois explications différentes… et une heure plus tard, ce n’est toujours pas clair. On a créé Concept pour que ça change.</p>
+        </div>
+
+        <div class="compare">
+          <div class="compare-col reveal">
+            <div class="compare-label bad"><span class="dot"></span>Sans Concept</div>
+            <div class="compare-box bad" aria-hidden="true">
+              <div class="browser">
+                <div class="browser-top">
+                  <div class="lights"><i></i><i></i><i></i></div>
+                  <div class="tabs-row">
+                    <span><b>W</b>Intérêts composés – Wiki</span>
+                    <span><b>▶</b>Expliqué en 10 min</span>
+                    <span><b>?</b>Forum : « j’ai rien compris »</span>
+                    <span><b>G</b>intérêts composés simple</span>
+                    <span><b>▶</b>Partie 2</span>
+                    <span><b>R</b>Quelqu’un peut expliquer ?</span>
+                  </div>
+                </div>
+                <div class="browser-body">
+                  <div class="sk t"></div>
+                  <div class="sk"></div><div class="sk" style="width:92%"></div><div class="sk" style="width:80%"></div>
+                  <div class="sk" style="width:95%"></div><div class="sk" style="width:60%"></div>
+                </div>
+              </div>
+              <div class="popup p1"><i class="bx bx-error-circle"></i>3 définitions différentes</div>
+              <div class="popup p2"><i class="bx bx-time-five"></i>58 min plus tard…</div>
+              <div class="popup p3">attends, laquelle est la bonne ?</div>
             </div>
+            <p class="compare-caption"><b>12 onglets, 3 vidéos,</b> et toujours rien de clair.</p>
           </div>
-          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-            <div class="glass-card">
-              <div class="icon-box"><i class="bx bx-user"></i></div>
-              <h3>Le Hub</h3>
-              <p>Personnalisez votre expérience et définissez vos préférences académiques.</p>
+
+          <div class="compare-col reveal" style="--d:.1s">
+            <div class="compare-label good"><span class="dot"></span>Avec Concept</div>
+            <div class="compare-box good" aria-hidden="true">
+              <div class="clean-card">
+                <span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span>
+                <h4>Intérêts composés</h4>
+                <p>Ton argent rapporte des intérêts, et ces intérêts se mettent eux aussi à rapporter. Comme une boule de neige qui dévale une pente.</p>
+                <div class="clean-foot"><span>Quelques minutes</span><span class="got-it"><i class="bx bx-check"></i>Compris</span></div>
+              </div>
             </div>
+            <p class="compare-caption"><b>Une fiche claire, quelques minutes,</b> et ça fait enfin tilt.</p>
           </div>
-          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
-            <div class="glass-card">
-              <div class="icon-box"><i class="bx bx-trophy"></i></div>
-              <h3>Gamification</h3>
-              <p>Restez motivé grâce à 7 niveaux de progression passionnants.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Method ============ -->
+    <section class="section" id="method" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Comment ça marche</span>
+          <h2>Chaque notion expliquée <span class="serif">en 4 temps.</span></h2>
+          <p>Toujours la même structure simple, pensée pour que ça rentre, et que ça reste.</p>
+        </div>
+
+        <div class="method reveal" style="--d:.1s">
+          <div class="method-steps" role="tablist">
+            <button class="mstep active" role="tab" aria-selected="true"><span class="mnum">01</span><span><b>À quoi ça sert</b><small>On commence par le pourquoi. Deux phrases, zéro jargon.</small></span><i class="mprog"></i></button>
+            <button class="mstep" role="tab" aria-selected="false"><span class="mnum">02</span><span><b>Un exemple concret</b><small>Une situation de la vraie vie, que tu visualises tout de suite.</small></span><i class="mprog"></i></button>
+            <button class="mstep" role="tab" aria-selected="false"><span class="mnum">03</span><span><b>Comment ça marche</b><small>Une fois l’idée comprise, on va un cran plus loin.</small></span><i class="mprog"></i></button>
+            <button class="mstep" role="tab" aria-selected="false"><span class="mnum">04</span><span><b>Pour aller plus loin</b><small>Des vidéos et des articles choisis, si tu veux creuser.</small></span><i class="mprog"></i></button>
+          </div>
+
+          <div class="method-view">
+            <div class="mv-card">
+              <div class="mv-head">
+                <div>
+                  <span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span>
+                  <h3>Intérêts composés</h3>
+                </div>
+                <span class="tag">Économie</span>
+              </div>
+              <div class="mv-progress"><span class="on"></span><span></span><span></span><span></span></div>
+
+              <div class="mpanels">
+                <div class="mpanel active">
+                  <span class="label">01 · À quoi ça sert</span>
+                  <p class="big">Faire travailler ton argent. Les intérêts que tu gagnes rapportent eux aussi des intérêts.</p>
+                  <p>C’est pour ça qu’épargner tôt, même de petites sommes, fait une vraie différence plus tard.</p>
+                </div>
+                <div class="mpanel">
+                  <span class="label">02 · Un exemple concret</span>
+                  <p>Tu places 1 000 € à 5 % par an, sans jamais rien ajouter :</p>
+                  <div class="chart">
+                    <div class="col"><span class="val">1 050 €</span><div class="b" style="height:24%"></div><span class="yr">1 an</span></div>
+                    <div class="col"><span class="val">1 629 €</span><div class="b" style="height:38%"></div><span class="yr">10 ans</span></div>
+                    <div class="col"><span class="val">2 653 €</span><div class="b" style="height:61%"></div><span class="yr">20 ans</span></div>
+                    <div class="col"><span class="val">4 322 €</span><div class="b" style="height:100%"></div><span class="yr">30 ans</span></div>
+                  </div>
+                </div>
+                <div class="mpanel">
+                  <span class="label">03 · Comment ça marche</span>
+                  <p>Chaque année, les intérêts s’ajoutent à ton capital. L’année suivante, tu gagnes donc des intérêts sur une somme plus grosse. C’est pour ça que la courbe accélère avec le temps.</p>
+                  <div class="formula">capital × (1 + taux)<sup>années</sup></div>
+                </div>
+                <div class="mpanel">
+                  <span class="label">04 · Pour aller plus loin</span>
+                  <div class="res">
+                    <div><span class="ri"><i class="bx bx-play"></i></span><span>Les intérêts composés en 5 minutes<small>Vidéo</small></span><i class="bx bx-chevron-right go"></i></div>
+                    <div><span class="ri"><i class="bx bx-file"></i></span><span>Pourquoi commencer tôt change tout<small>Article</small></span><i class="bx bx-chevron-right go"></i></div>
+                    <div><span class="ri"><i class="bx bx-calculator"></i></span><span>Calcule ton épargne dans 10 ans<small>Exercice</small></span><i class="bx bx-chevron-right go"></i></div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="ai-teacher" class="ai-section py-5">
+    <!-- ============ Features ============ -->
+    <section class="section" id="features" style="padding-top:0">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6 ai-illustration-container" data-aos="fade-right">
-            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="ai-teacher-svg">
-              <defs>
-                <linearGradient id="teacherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
-                  <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
-                </linearGradient>
-                <filter id="glow">
-                  <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
-                  <feMerge>
-                    <feMergeNode in="coloredBlur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                  </feMerge>
-                </filter>
-              </defs>
-              <rect x="10" y="10" width="180" height="180" rx="20" fill="none" stroke="url(#teacherGrad)" stroke-width="1" stroke-dasharray="10 5" opacity="0.3" />
-              <path d="M40 190 Q40 140 100 140 Q160 140 160 190" fill="none" stroke="url(#teacherGrad)" stroke-width="3" filter="url(#glow)" />
-              <path d="M100 140 L85 165 L100 190 L115 165 Z" fill="url(#teacherGrad)" opacity="0.8" /> 
-              <circle cx="100" cy="85" r="45" fill="none" stroke="url(#teacherGrad)" stroke-width="3" filter="url(#glow)" />
-              <path d="M80 80 Q85 75 90 80" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" />
-              <path d="M110 80 Q115 75 120 80" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" />
-              <path d="M85 105 Q100 115 115 105" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" />
-              <circle cx="30" cy="50" r="3" fill="url(#teacherGrad)" filter="url(#glow)">
-                <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="170" cy="150" r="3" fill="url(#teacherGrad)" filter="url(#glow)">
-                <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite" />
-              </circle>
-              <line x1="30" y1="50" x2="60" y2="70" stroke="url(#teacherGrad)" stroke-width="0.5" opacity="0.4" />
-            </svg>
+        <div class="section-head reveal">
+          <span class="eyebrow">Dans l’app</span>
+          <h2>Tout pour apprendre <span class="serif">à ton rythme.</span></h2>
+          <p>Cinq minutes dans le métro ou une heure le dimanche : Concept s’adapte à ta vie, pas l’inverse.</p>
+        </div>
+
+        <div class="bento">
+          <div class="card span-4 reveal">
+            <div class="ic"><i class="bx bx-layer"></i></div>
+            <h3>Une notion à la fois</h3>
+            <p>Les grands sujets découpés en petites idées claires, qu’on apprend l’une après l’autre. Sans se noyer.</p>
+            <div class="vis stack" aria-hidden="true">
+              <div class="sc"><div class="sc-row"><h5>Récursivité</h5></div></div>
+              <div class="sc"><div class="sc-row"><h5>Photosynthèse</h5></div></div>
+              <div class="sc">
+                <div class="sc-row"><h5>Offre et demande</h5><span class="tag blue"><i class="bx bx-bulb"></i>Débutant</span></div>
+                <p>Les prix bougent jusqu’à ce que ce que les gens veulent corresponde à ce qui est disponible.</p>
+                <div class="tags"><span class="tag">Économie</span><span class="tag">Marchés</span></div>
+              </div>
+            </div>
           </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <span class="ai-badge">Tuteur Personnel</span>
-            <h2 class="mt-3">Votre Professeur IA</h2>
-            <p class="text-secondary mt-4">Ne restez plus jamais bloqué. Notre Professeur IA est disponible 24h/24 pour expliquer les concepts en profondeur et répondre à vos questions spécifiques.</p>
-            <ul class="feature-list">
-              <li><i class="bx bx-check-circle"></i> Explications approfondies instantanées</li>
-              <li><i class="bx bx-check-circle"></i> Chat interactif d'assistance</li>
-              <li><i class="bx bx-check-circle"></i> Analyse de concepts en temps réel</li>
-            </ul>
+
+          <div class="card span-2 reveal" style="--d:.08s">
+            <div class="ic"><i class="bx bx-slider-alt"></i></div>
+            <h3>Ton Hub</h3>
+            <p>Choisis tes matières et ton niveau. On s’occupe du reste.</p>
+            <div class="vis hub-prefs" aria-hidden="true">
+              <div class="pref">Informatique <span class="sw on"></span></div>
+              <div class="pref">Biologie <span class="sw on"></span></div>
+              <div class="pref">Histoire <span class="sw"></span></div>
+            </div>
+          </div>
+
+          <div class="card span-3 reveal">
+            <div class="ic"><i class="bx bx-trophy"></i></div>
+            <h3>7 niveaux à débloquer</h3>
+            <p>Chaque notion apprise te fait progresser. De quoi garder la motivation.</p>
+            <div class="vis" aria-hidden="true">
+              <div class="levels">
+                <div class="done" style="height:22%"></div>
+                <div class="done" style="height:34%"></div>
+                <div class="done" style="height:46%"></div>
+                <div class="cur" data-label="Toi" style="height:58%"></div>
+                <div style="height:70%"></div>
+                <div style="height:84%"></div>
+                <div style="height:100%"></div>
+              </div>
+              <div class="levels-x"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+            </div>
+          </div>
+
+          <div class="card span-3 reveal" style="--d:.08s">
+            <div class="ic"><i class="bx bx-bookmark"></i></div>
+            <h3>Ton carnet de concepts</h3>
+            <p>Garde les notions qui comptent pour toi, et relis-les dès que tu en as besoin.</p>
+            <div class="vis hub-prefs" aria-hidden="true">
+              <div class="pref"><span style="display:flex;align-items:center;gap:10px"><i class="bx bxs-bookmark" style="color:var(--blue)"></i>Algorithme</span><span class="tag">Enregistré</span></div>
+              <div class="pref"><span style="display:flex;align-items:center;gap:10px"><i class="bx bxs-bookmark" style="color:var(--blue)"></i>Intérêts composés</span><span class="tag">Enregistré</span></div>
+              <div class="pref"><span style="display:flex;align-items:center;gap:10px"><i class="bx bxs-bookmark" style="color:var(--blue)"></i>Photosynthèse</span><span class="tag">Enregistré</span></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ============ AI Teacher ============ -->
+    <section class="section" id="ai-teacher" style="padding-top:0">
+      <div class="container ai">
+        <div class="reveal">
+          <span class="eyebrow">Ton prof IA</span>
+          <div class="section-head">
+            <h2>Une question ? <span class="serif">Demande, tout simplement.</span></h2>
+            <p>Pas compris un passage ? Ton prof IA te le réexplique autrement, à n’importe quelle heure. Sans jugement, et autant de fois qu’il le faut.</p>
+          </div>
+          <ul class="check-list">
+            <li><i class="bx bx-check"></i>Des explications adaptées à ton niveau</li>
+            <li><i class="bx bx-check"></i>Un autre exemple si le premier ne te parle pas</li>
+            <li><i class="bx bx-check"></i>Dispo 24h/24, même à minuit la veille d’un exam</li>
+          </ul>
+        </div>
+
+        <div class="chat reveal" style="--d:.1s" aria-hidden="true">
+          <div class="chat-top">
+            <span class="ai-dot"><i class="bx bxs-zap"></i></span>
+            <div><b>Prof IA</b><small>En ligne</small></div>
+          </div>
+          <div class="chat-body">
+            <div class="msg me">J’ai toujours pas compris la récursivité. Tu peux m’expliquer simplement ?</div>
+            <div class="msg bot">
+              Bien sûr ! Imagine des <b>poupées russes</b>. Pour trouver la plus petite, tu ouvres une poupée… puis tu refais exactement pareil avec celle qui est dedans, jusqu’à ce qu’il n’y ait plus rien à ouvrir.
+              <div class="msg-card"><div class="label">L’idée clé</div>Une fonction qui résout un problème en s’appelant elle-même sur une version plus petite.</div>
+            </div>
+            <div class="msg me">Ah, donc il faut un moment où ça s’arrête ?</div>
+            <div class="msg bot typing"><span></span><span></span><span></span></div>
+          </div>
+          <div class="chat-input">Pose ta question sur cette notion…<span class="send"><i class="bx bx-up-arrow-alt"></i></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section id="download">
+      <div class="container">
+        <div class="cta reveal">
+          <img class="cta-logo" src="../assets/img/logo.svg" alt="Concept">
+          <h2>Ton prochain déclic <br><span class="serif">commence ici.</span></h2>
+          <p>Télécharge Concept gratuitement et apprends ta première notion en quelques minutes.</p>
+          <div class="store-row">
+            <a class="store-btn light" href="https://apps.apple.com/fr/app/concept-a-new-way-to-learn/id6473735952">
+              <i class="bx bxl-apple"></i><span><small>Télécharger dans l’</small><strong>App Store</strong></span>
+            </a>
+            <a class="store-btn light" href="https://play.google.com/store/apps/details?id=com.learnbyconcept.app">
+              <i class="bx bxl-play-store"></i><span><small>Disponible sur</small><strong>Google Play</strong></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="footer-premium">
-      <div class="container">
-        <div class="footer-blur-content">
-          <div class="footer-left">
-            <p class="brand-text">Concept</p>
-            <p class="copyright-minimal">© 2024</p>
-          </div>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="brand"><img src="../assets/img/logo.svg" alt="">Concept</a>
+      <nav class="footer-links">
+        <a href="../privacy-policy.html">Politique de confidentialité</a>
+        <a href="delete-account.html">Supprimer mon compte</a>
+        <a href="../index.html" lang="en">English</a>
+      </nav>
+      <p class="copyright">© 2026 Concept. Tous droits réservés.</p>
+    </div>
+  </footer>
 
-          <div class="footer-center">
-            <a href="../privacy-policy.html" class="nav-minimal-link">Politique de confidentialité</a>
-          </div>
-
-          <div class="footer-right">
-            <div class="custom-select-wrapper">
-              <div class="custom-select-trigger">
-                <img src="https://flagcdn.com/w40/fr.png" alt="FR" class="flag-img">
-                <span>FR</span>
-                <i class="bx bx-chevron-up"></i>
-              </div>
-              <div class="custom-options">
-                <a href="../index.html" class="custom-option">
-                  <img src="https://flagcdn.com/w40/us.png" alt="EN"> EN
-                </a>
-                <a href="#" class="custom-option active">
-                  <img src="https://flagcdn.com/w40/fr.png" alt="FR"> FR
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-  <script src="../assets/vendor/aos/aos.js"></script>
-  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script>
-    AOS.init({ duration: 1000, once: true });
-    window.onscroll = function() {
-      if (window.scrollY > 80) document.getElementById('header').classList.add('header-scrolled');
-      else document.getElementById('header').classList.remove('header-scrolled');
-    };
-  </script>
+  <script src="../assets/js/site.js"></script>
 </body>
 </html>
