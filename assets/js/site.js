@@ -2,13 +2,41 @@
   document.documentElement.classList.add('js');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Header background on scroll */
+  /* Header background, scroll progress and hero depth (one rAF per frame) */
   var header = document.querySelector('.site-header');
-  function onScroll() {
-    if (header) header.classList.toggle('scrolled', window.scrollY > 12);
+  var progress = document.createElement('div');
+  progress.className = 'scroll-progress';
+  document.body.appendChild(progress);
+
+  var stage = document.querySelector('.stage');
+  var depth = stage && !reduced && window.matchMedia('(pointer: fine) and (min-width: 901px)').matches;
+  var mx = 0, my = 0, queued = false;
+
+  function frame() {
+    queued = false;
+    var y = window.scrollY;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (header) header.classList.toggle('scrolled', y > 12);
+    progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+    if (depth && y < 1400) {
+      stage.style.setProperty('--mx', mx.toFixed(3));
+      stage.style.setProperty('--my', my.toFixed(3));
+      stage.style.setProperty('--sy', Math.round(y));
+    }
   }
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+  function queue() {
+    if (!queued) { queued = true; requestAnimationFrame(frame); }
+  }
+  frame();
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue, { passive: true });
+  if (depth) {
+    window.addEventListener('pointermove', function (e) {
+      mx = e.clientX / window.innerWidth - 0.5;
+      my = e.clientY / window.innerHeight - 0.5;
+      queue();
+    }, { passive: true });
+  }
 
   /* Reveal on scroll */
   var items = document.querySelectorAll('.reveal');
