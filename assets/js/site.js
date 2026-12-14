@@ -111,6 +111,13 @@
     }
   }
 
+  /* Analytics: App Store / Google Play button clicks */
+  document.querySelectorAll('.store-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (window.amplitude && window.amplitude.track) window.amplitude.track('Download Clicked');
+    });
+  });
+
   /* Card spotlight following the cursor */
   document.querySelectorAll('.card').forEach(function (card) {
     card.addEventListener('pointermove', function (e) {

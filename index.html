@@ -18,6 +18,18 @@
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/css/style.css" rel="stylesheet">
   <script>document.documentElement.classList.add('js')</script>
+  <script src="https://cdn.amplitude.com/script/f159fa91f225952759dbc9ead607a2b5.js"></script>
+  <script>
+    if (window.amplitude && window.sessionReplay) {
+      window.amplitude.add(window.sessionReplay.plugin({ sampleRate: 1, serverZone: 'US' }));
+      window.amplitude.init('f159fa91f225952759dbc9ead607a2b5', {
+        serverZone: 'US',
+        autocapture: true,
+      });
+    } else {
+      console.error('[amplitude] SDK did not load — no events will be sent');
+    }
+  </script>
 </head>
 
 <body>

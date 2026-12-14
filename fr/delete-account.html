@@ -14,6 +14,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="../assets/css/style.css" rel="stylesheet">
+  <script src="https://cdn.amplitude.com/script/f159fa91f225952759dbc9ead607a2b5.js"></script>
+  <script>
+    if (window.amplitude && window.sessionReplay) {
+      window.amplitude.add(window.sessionReplay.plugin({ sampleRate: 1, serverZone: 'US' }));
+      window.amplitude.init('f159fa91f225952759dbc9ead607a2b5', {
+        serverZone: 'US',
+        autocapture: true,
+      });
+    } else {
+      console.error('[amplitude] SDK did not load — no events will be sent');
+    }
+  </script>
 </head>
 
 <body>
